@@ -1,0 +1,22 @@
+{
+  "name": "@pet-clinic/types",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0"
+  },
+  "devDependencies": {
+    "@pet-clinic/eslint-config": "workspace:*",
+    "@pet-clinic/typescript-config": "workspace:*",
+    "typescript": "5.9.2"
+  }
+}

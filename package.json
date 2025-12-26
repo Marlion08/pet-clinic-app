@@ -1,15 +1,28 @@
 {
-  "name": "my-turborepo",
+  "name": "ss-pet-clinic",
   "private": true,
+  "description": "S.S Pet Clinic Madurai - AI-powered pet companion platform",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
+    "dev:user": "turbo run dev --filter=@pet-clinic/user",
+    "dev:admin": "turbo run dev --filter=@pet-clinic/admin",
     "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types"
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "check-types": "turbo run check-types",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "firebase:deploy": "firebase deploy",
+    "firebase:emulators": "firebase emulators:start",
+    "test:firebase": "npx tsx scripts/test-firebase.ts",
+    "test:ai": "npx tsx scripts/test-ai.ts",
+    "seed:admin": "npx tsx scripts/seed-admin.ts"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "dotenv": "^16.4.7",
     "prettier": "^3.7.4",
+    "prettier-plugin-tailwindcss": "^0.6.12",
+    "tsx": "^4.19.0",
     "turbo": "^2.7.1",
     "typescript": "5.9.2"
   },

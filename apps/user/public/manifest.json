@@ -1,0 +1,21 @@
+{
+  "name": "S.S Pet Clinic",
+  "short_name": "SS Pet Clinic",
+  "description": "Your Pet's Health, Our Priority - AI-powered pet companion app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle", "shopping"],
+  "lang": "en",
+  "dir": "ltr"
+}

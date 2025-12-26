@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "pet-clinic-app-86acb"
+  },
+  "targets": {
+    "pet-clinic-app-86acb": {
+      "hosting": {
+        "user": [
+          "pet-clinic-app-86acb"
+        ],
+        "admin": [
+          "pet-clinic-admin-app"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
